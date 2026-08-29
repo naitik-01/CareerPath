@@ -56,11 +56,6 @@ function App() {
 
         </div>
 
-        <div className="user-menu">
-          <div className="avatar">N</div>
-          <span>Naitik</span>
-        </div>
-
       </nav>
 
       <main className="main-content">

@@ -77,7 +77,7 @@ function Dashboard({ careerData, onStart }) {
           </motion.div>
 
           <h1>
-            Hey, Naitik.
+            Hey
             <span>👋</span>
           </h1>
 
